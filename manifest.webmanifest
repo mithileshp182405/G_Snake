@@ -1,0 +1,14 @@
+{
+  "name": "¹²ßñàké",
+  "short_name": "¹²ßñàké",
+  "description": "¹²ßñàké — a realistic snake game with levels, coin rewards, daily streaks, skins and rival snakes.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#06070d",
+  "theme_color": "#06070d",
+  "icons": [
+    { "src": "assets/logo-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
